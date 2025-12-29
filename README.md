@@ -19,16 +19,26 @@ The system operates by framing data into chunks prefixed with channel IDs and le
 ## Usage:
 
 1. Clone the repository:
+
    `git clone https://github.com/github/multiplexed-stream-file-transfer.git`
 
-2. Navigate to the project directory:
+3. Navigate to the project directory:
+
    `cd multiplexed-stream-file-transfer`
 
-3. Server (Receiver):
+4. Server (Receiver):
+
    `node server.js password<PASSWORD>`
    
-4. Client (Sender):
+5. Client (Sender):
+   
    `node client.js localhost<SERVER_IP> 3000<PORT> password<PASSWORD> file1_path file2_path <SPACE_SEPARATED_FILE_PATHS>`
+   
+After this, the files will be available at the ./received folder with Date.now() pre-appended to them
+<p align="center">
+   <img width="510" height="162" alt="image" src="https://github.com/user-attachments/assets/7d0ee4f0-1566-42a2-b470-d6d1e9429349" />
+   <img width="218" height="77" alt="image" src="https://github.com/user-attachments/assets/a2fed62b-80d7-4c5e-9a35-9a40909e3284" />
+</p>
 
 
 NOTE: Make sure the server is running before the client connects.
@@ -36,6 +46,5 @@ NOTE: Make sure the server is running before the client connects.
 NOTE: The password used is pre-agreed upon by both client and server.
 
 NOTE: To run client and server on different machines, everything is same except we need to use ngrok TCP tunnel, which connects to localhost:3000 and provide that IP_ADDRESS and PORT instead.
-
 ## Work to be Done:
 - Adding a progress bar for each file at both client and server.
