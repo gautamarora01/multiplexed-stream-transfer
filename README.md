@@ -1,6 +1,11 @@
 # Multiplexed Stream File Transfer
 
-The system operates by framing data into chunks prefixed with channel IDs and length headers (a unique channel ID is assigned to each file). This allows the server to correctly route binary data through a single shared medium and then to the appropriate decompression and decryption pipelines for each file simultaneously.
+The code operates by framing data into chunks prefixed with channel IDs and length headers (a unique channel ID is assigned to each file). This allows routing of binary data through a single shared medium and then to the appropriate decompression and decryption pipelines for each file simultaneously.
+
+<p align="center">
+   <img width="344" height="111" alt="image" src="https://github.com/user-attachments/assets/ec817e4d-6908-4f44-94ff-760d604d7a04" />
+   <p>Source: https://nodejsdesignpatterns.com/</p>
+</p>
 
 ## Features:
 
